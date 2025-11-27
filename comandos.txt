@@ -4,3 +4,4 @@ cat anillo.txt | grep -w anillo
 cat anillo.txt | grep -vin anillo
 cat anillo.txt | grep ^Frodo
 cat anillo.txt | grep "Mordor."$
+cat anillo.txt | grep ["fue", "que"] ue
