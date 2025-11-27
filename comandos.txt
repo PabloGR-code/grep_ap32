@@ -2,3 +2,4 @@ cat anillo.txt | grep agujero
 cat anillo.txt | grep -i agujero
 cat anillo.txt | grep -w anillo
 cat anillo.txt | grep -vin anillo
+cat anillo.txt | grep ^Frodo
